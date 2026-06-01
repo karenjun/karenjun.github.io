@@ -1,0 +1,341 @@
+
+/* MOBILE FIRST 
+Función: Los estilos base deben estar pensados para pantallas pequeñas. Luego se amplían con media queries. */
+
+.header {
+  display: flex;
+  justify-content: space-between; /*Flexbox*/
+}
+
+
+.productos {
+  display: flex;
+  flex-direction: column; /* ✅ Mobile First: base móvil */
+}
+
+
+/* Estilo y recorte de imágen portada */
+.img-redonda {
+  width: 500px;       /* tamaño */
+  height: 500px;      /* tamaño */
+  object-fit: cover;  /* recorte proporcional */
+  border-radius: 50%; /* círculo */
+  margin: auto;
+  display: block;
+  padding: 60px;
+}
+
+
+/* Estilos globales */
+*{
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ box-sizing: border-box;
+ 
+ 
+}
+
+
+
+
+/* Encabezado principal */
+h1 {
+  color: #5541E8;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+
+.textodestacado {
+  color: #FD9AFA;
+}
+
+
+h2 {
+  color: #5541E8;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold
+}
+
+
+.presentacion {
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* espacio entre texto e imagen */
+}
+
+
+
+
+
+
+
+
+
+
+/* SERVICIOS */
+.contenedor-padre {
+  width: 700px;         /* este define el espaciado horizontal que tendrá */
+  margin: 20px auto;   /* este alinea lo elementos al centro */
+  border: 0
+  margin-bottom: 20px;
+   text-align: center;
+}
+
+.caja {
+  text-align: center;
+}
+
+
+
+
+
+
+
+/* BUSCADOR */
+.buscador {
+  background-color: #a6a6a65b;
+  width: 800px;
+  margin: 20px auto;
+  color: #2c2c2c;
+  border: 0
+  margin-bottom: 20px;
+   text-align: center;
+}
+
+
+
+
+
+/* CONTENEDOR CSS GIRD */
+/* Base: Mobile First → 2 columnas se ve en repeat(2, 1fr */
+.mi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
+  gap: 20px; /* espacio entre cajas */
+  margin: 40px auto;
+  max-width: 800px;
+}
+
+.mi-grid .item {
+  background-color: #FD9AFA;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+
+
+
+
+/* CONTENEDOR FORMULARIO */
+form {
+      width: 730px;
+      margin: 20px auto;
+      border: 5px solid #FD9AFA; /* grosor, estilo, color */
+      padding: 30px;
+      background-color: #5541E8;
+      color: #E1D7BC;
+      font-size: 16px;
+      border-radius: 10px;   /*Esquinas redondeadas.*/
+    margin: 40px auto;
+      
+      
+    }
+
+     
+label,input{
+  margin-bottom: 15px;
+    
+}
+
+
+/* FLEXBOX 
+ Función: Organiza elementos en fila o columna de manera flexible (cabecera, tarjetas). display: flex en tu CSS.*/
+
+.fila-form  {
+  display: flex;
+  justify-content: space-between; /* flexbox aplicado,ok.y justify-content separa label a la izq. y input a la derecha */
+  align-items: center; /* alinea verticalmente */
+  margin-bottom: 15px;
+} 
+
+.fila-form label {
+  text-align: left;
+  flex: 1; /* ocupa espacio a la izquierda */
+}
+
+.fila-form input {
+  text-align: right;
+  flex: 1; /* ocupa espacio a la derecha */
+}
+
+
+
+/* Texto y listas */
+    p,ul { 
+      color: #656565;
+      font-size: 12px;
+      margin-bottom: 20px;
+      text-align: center;
+      
+    }
+
+.em {
+  font-style: italic;
+}
+
+.strong {
+  font-weight: bold;
+}
+
+/* Tarjeta centrada, esta no la usaré por ahora...*/
+   .card {
+      display: block;
+      width: 300px;
+      padding: 20px;
+      border: 2px solid #000000; /* grosor, estilo, color */
+      margin: auto /* centra horizontalmente */
+    }
+
+
+
+/* 10. *prueba de un contenedor con flexbox adaptable configurado como un contenedor padre */
+.contenedor-padre {
+    display: flex; /* ¡Aquí activamos la magia! */
+    justify-content: space-between; /* Separa las cajas dejando el mismo espacio entre ellas */
+    align-items: center; /* Centra las cajas verticalmente */
+}
+
+
+
+
+/* FOOTER */
+footer {
+  background-color: #5541E8;
+  padding: 5px;
+  margin-top: 30px;
+}
+
+    
+
+
+
+
+
+
+/* 1. MÓVIL FIRST: Estilos generales para pantallas pequeñas y móviles */
+
+
+body {
+  font-size: 16px;
+  background-color: #DBE8EE;
+  width: 100%; /* El artículo ocupa todo el ancho en móviles */
+  font-size: 18px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px;
+}
+
+
+
+/* SEC PROYECTO DESTCADO */
+article {
+ padding: 30px;  /*borde interno de caja*/
+ width: 700px;         /* este define el espaciado horizontal que tendrá */
+ margin: 20px auto;
+ text-align: center;  /* centra todo el contenido inline/inline-block */
+}
+
+.botonver {
+  width: auto;        /* deja que el botón se ajuste a su contenido */
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+.texto-presentacion {
+    text-align: center; /* Mantiene el texto centrado */
+  
+  }
+
+
+
+
+/* 2. MEDIA QUERY / @media
+
+(siempre el @media va separado al final del archivo CSS para dar la instrucción por sobre todos los que estan de aqui hacia arriba )
+
+VARIABLES:
+
+@media (min-width: 576px) {  ✅ Tablet  }
+@media (min-width: 992px) {  ✅ Escritorio }
+
+-min-width: desde x px minimo de pantalla
+-max-width: hasta x maximo de pantalla
+
+*/
+
+
+
+
+
+/*AJUSTES PANTALLA: Max 768px es decir celular o tablet.*/
+@media (max-width: 768px) {
+
+  /* Cambios de fondo y estructura para pantallas desde la medida 768 px en adelante */
+
+
+
+
+article {
+  padding: 50px;
+}
+
+
+  
+/* Controla el ancho de los párrafos en PC para que no se estiren al infinito */
+p{
+      max-width: 700px;
+      font-size: 15px; /* Texto un poco más grande en PC */
+      text-align: center; /* añade esto si quieres centrar párrafos */
+}
+
+
+body {
+  font-size: 18px;
+  background-color:#86daf8;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+}
+
+/* MEDIA QUERIES: Tablet (≥576px) → 3 columnas */
+@media (min-width: 576px) { /* ✅ Tablet */ 
+  .productos { 
+    flex-direction: row; 
+  }
+  .mi-grid {
+    grid-template-columns: repeat (3, 1fr); /* 3 columnas en tablet */
+  }
+}
+
+
+/* MEDIA QUERIES: Escritorio (≥992px) → también 3 columnas */
+@media (min-width: 992px) { /* ✅ Escritorio */ 
+  .mi-grid { 
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas en escritorio */
+  }
+  }
+
+
+
+
+
+
+   /* margin auto se adapta cuando agrando o achico el navegador, manteniendo centrado el elemento. */
+
+   /*  margin-top :  Para darle un margen (separación) con el contenido superior */

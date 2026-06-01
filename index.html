@@ -1,0 +1,365 @@
+<!-- la etiquetas de DOCTYPE indica que esta escrito con html5 y la etiqueta html marca el inicio y fin del documento-->
+
+
+<!DOCTYPE html>
+ <html lang="es">
+
+
+
+ <!-- la etiquetas Head define información esencial para que el navegador interprete la página (contiene metadatos, título y enlaces a recursos) y Body indica de inicio a fin el contenido visible al usuario. En Style estoy definiendo una regla para los colores en titulares.-->
+
+
+    <head>
+         <meta charset="UTF-8">
+
+<!-- BOOTSTRAP CDN, este es css, siempre va en el head y su compa js alfinal del body -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+<!-- META VIEWPORT: Función: Permite que la página se adapte al ancho del dispositivo (móvil, tablet, escritorio). -->
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+         <title>Primera pag</title>
+         <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+
+
+
+    <body>
+
+<!-- NAVBAR COLAPSABLE/HAMBURGUESA -->
+ 
+ <!--  Función: Barra de navegación que se expande en escritorio y se convierte en menú hamburguesa en móvil. (Siempre, o casi siempre va al inicio de el body) puede ser nav, navbar-toggler o collapse navbar-collapse -->
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Menú de Navegación</a>
+
+    <!-- Botón hamburguesa -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Bloque colapsable -->
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Cotiza aquí</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Tienda</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  
+
+
+
+
+<!-- HEADER/LOGO -->
+
+     <!-- 1. Encabezado/Logo arriba (Suelto para que no rompa el flexbox de abajo) -->
+      <!-- Encabezado principal -->
+        <header style="padding: 20px 0;">
+             <h1> 
+                <em class="textodestacado">LOGO</em>
+            </h1>
+        </header>
+
+
+
+
+
+
+<!-- PRESENTACIÓN -->
+
+<!-- Esta es la presentación de mi web: titular y foto, envueltos en un div de clase presentación para poder configurar su posicionamiento en style.css (el div con clase me permite enlazar secciones nombradas "x" con estilos css invocandolos desde alli con su nombre "x") -->
+
+   <!-- Lo ideal es que cada elemento internno también valla clasificado con un div -->
+
+<div class="presentacion">
+    
+    <div class="texto-presentacion">
+           <h1> 
+             Hola mundo :) <br>
+             soy <em class="textodestacado">Karen Jun</em>
+             </h1>
+                    <!-- LOS ELEMENTOS INCORPORADOS AQUÍ se mantendrán alineados con tu foto y txts de presentación -->
+                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui molestiae dolor aut enim.</p>
+
+                     <img src="assets/img/1776354641480 foto k.jpg" 
+                          alt="foto de karen jun"
+                          class="img-redonda">
+                          
+    </div>       
+</div> 
+
+
+
+
+     <!-- <aside> → Información secundaria o complementaria.-->
+        <aside>
+
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <strong>Harum ipsa vitae</strong> dolorum nemo nihil eos libero temporibus quos porro earum odio et, dicta facilis dolores corporis atque voluptatum perspiciatis eligendi!</p>
+
+           <a href="https://www.behance.net/jun07" target="_blank">Portafolio Behance</a>
+    
+        </aside>
+
+
+
+
+<!--SEC PROYECTO DESTCADO-->
+     <!-- <section> → Agrupa contenido temático.
+     <article> → Contenido independiente (noticia, post, proyecto). -->
+        <section>
+           <article>
+               <h2>Proyecto destacado</h2>
+
+               <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima velit, labore quod consectetur deleniti tempore hic delectus nulla quibusdam sit.</p>
+
+               <button class="botonver">VER AQUÍ</button>
+           </article>
+           
+        </section>
+
+
+  
+
+
+
+<!--SERVICIOS-->
+ <!--10. *prueba de un contenedor con flexbox adaptable configurado como un contenedor padre -->
+<div class="contenedor-padre">
+    <div class="caja">Web</div>
+    <div class="caja">Audiovisual</div>
+    <div class="caja">Diseño Grafico</div>
+    <div class="caja">Ilustración</div>
+</div>
+
+
+
+
+
+
+<!-- BUSCADOR */ -->
+     <!-- las siguientes etiquetas son para simular un campo de busqueda de palabras clave en esta pagina web -->
+
+         <form class="buscador">
+
+              <label>Palabras clave</label>
+              <input type="text">
+              <button>Buscar</button>
+            
+         </form>
+
+
+
+
+
+<!-- CONTENEDOR CSS GIRD 
+Función: Divide la página en áreas (ejemplo: contenido + barra lateral). -->
+<section class="mi-grid">
+  <div class="item">Caja 1</div>
+  <div class="item">Caja 2</div>
+  <div class="item">Caja 3</div>
+  <div class="item">Caja 4</div>
+  <div class="item">Caja 5</div>
+  <div class="item">Caja 6</div>
+</section>
+
+
+
+<!-- CONTENEDOR FORMULARIO -->
+     <!-- las siguientes etiquetas son para simular un formulario donde el usuario ingrese datos y seleccione las opciones mas convenientes para cotizar su proyecto para enviar los datos al servidor, gracias al div se separan los elementos en contenedores para organizar los elementos en bloques -->
+
+    <h2>Cotiza tu proyecto</h2>
+
+        <form class="formulario">
+
+             <div class="fila-form">
+                  <label for="fecha">Fecha estimada</label>
+                  <input type="date" name="" id="fecha"> <br>
+                  </div>
+     
+             <div class="fila-form">
+                  <label for="">Numero de piezas aprox.</label>
+                  <input type="number" name="" id=""> 
+                  </div>
+     
+            <div class="fila-form">
+                  <label for="">Escoge tu color favorito</label>
+                  <input type="color" name="" id=""> 
+                  </div>
+    
+            <div class="fila-form">
+                  <label for="">Correo electrónico</label>
+                  <input type="email" name="" id=""> 
+                  </div>
+     
+            <div class="fila-form">
+                  <label for="">Quieres que te enviemos ofertas a tu email?</label>
+                  <input type="checkbox" name="" id=""> 
+                  </div>
+    
+                <input type="submit" value="Enviar"> 
+
+             </div>
+
+        </form>
+
+
+
+<!-- Botón para ir arriba -->
+<button id="btnIrArriba" 
+        style="position: fixed; bottom: 80px; right: 20px; display: inline-block; padding: 10px 15px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer;">
+    ↑ Ir arriba
+</button>
+
+
+
+
+
+<!-- FOOTER -->
+         <footer>
+             <p style="color: azure;">&copy; 2026 Karen Jun - Todos los derechos reservados</p>
+         </footer>
+
+
+
+
+<!-- SCRIPT CSS
+ Vincular tu script (pestalla de css,estilos) -->
+<script src="assets/js/script.js"></script>
+
+
+
+
+<!-- BOOTSTRAP CDN: 
+ Función: Importa estilos y scripts de Bootstrap para usar su sistema responsivo y componentes listos.
+  (este es js, siempre va antes de que termine el body, y el otro va en el head) -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
+    </body>
+
+</html>
+
+
+
+
+
+
+<!-- ✅ Captura responsiva guardada en ASSETS/IMG -->
+
+
+
+
+
+
+
+
+
+
+<!-- de aqui en adelante describiré los usos básicos de cada etiqueta 
+
+
+<!DOCTYPE html> → Indica que el documento está escrito en HTML5.
+<html> → Contenedor raíz de todo el documento.
+<head> → Incluye metadatos, título y enlaces a recursos externos (CSS, scripts).
+<body> → Contiene todo el contenido visible para el usuario.
+<h1>, <h2> → Encabezados jerárquicos para títulos y subtítulos.
+<br> Salto de linea.
+<p> → Define párrafos de texto.
+<strong>, <em> → Resaltan texto: 
+    <strong> da énfasis fuerte (negrita), 
+    <em> énfasis leve (cursiva).
+<img> → Inserta imágenes en la página.
+<a> → Crea enlaces a otras páginas o recursos.
+<button> → Botón interactivo para acciones.
+<ul>, <li> → Lista desordenada y sus elementos.
+<form> → Agrupa campos para enviar datos al servidor.
+<label> → Asocia texto descriptivo a un campo de formulario.
+<input> → Campo de entrada de datos (texto, fecha, número, color, email, checkbox, etc.).
+<div> → Contenedor genérico para agrupar y organizar elementos en bloques.
+
+
+
+
+<header> → Encabezado de la página o sección.
+<section> → Agrupa contenido temático.
+<article> → Contenido independiente (noticia, post, proyecto).
+<aside> → Información secundaria o complementaria.
+<footer> → Pie de página con créditos o enlaces.
+
+    -->
+
+
+
+
+
+
+
+
+    <!-- Esta caja de div card se adapta al tamaño del navegador... lo usaré en otra ocasión
+
+
+<div class="card"> 
+    Argentina
+</div>
+
+<div class="card"> 
+    Perú
+</div>
+
+<div class="card"> 
+    Chile
+</div>
+
+
+-->
+
+
+
+
+
+
+
+
+<!-- <u> PARA LISTAS : Las siguientes etiquetas son para indicar una lista desordenada donde encontraras categorias de mis proyectos 
+    
+         <ul>
+             <li>Web</li>
+             <li>Audiovisual</li>
+             <li>Diseño Grafico</li>
+             <li>Ilustración</li>
+         </ul>
+-->
+
+
+
+
+
+
+
+
+
+<!-- CONTENEDOR CSS GIRD DE BOOTSTRAP
+ 
+<div class="container my-5">
+  <div class="row">
+    <div class="col-4 bg-primary text-white p-3">Caja 1</div>
+    <div class="col-4 bg-secondary text-white p-3">Caja 2</div>
+    <div class="col-4 bg-success text-white p-3">Caja 3</div>
+    <div class="col-4 bg-danger text-white p-3">Caja 4</div>
+    <div class="col-4 bg-warning text-dark p-3">Caja 5</div>
+    <div class="col-4 bg-info text-dark p-3">Caja 6</div>
+  </div>
+</div>
+
+-->
